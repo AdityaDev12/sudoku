@@ -1,0 +1,24 @@
+/Users/adityadev/.ghcup/ghc/9.10.3/lib/ghc-9.10.3/lib/aarch64-osx-ghc-9.10.3/rts-1.0.2/include/ghcversion.h:
+  hash: 7590ea01e313d089c303211ba85b0e4454627be40dcb88be287ed32f7e97187f
+? /Users/adityadev/Desktop/sudoku-project/.stack-work/dist/aarch64-osx/ghc-9.10.3/build/sudoku-project/autogen/Paths_sudoku_project.hs
+: hash: 7509fb1d74f008b668b0bd266c86482d6a16bc102ea73fb1002680b781e44d46
+/Users/adityadev/Desktop/sudoku-project/.stack-work/dist/aarch64-osx/ghc-9.10.3/build/sudoku-project/autogen/cabal_macros.h:
+  hash: 3e1787058e30f8b97c08fa94de03e7e6dd26df7577cfe9ab2a3596a1a37fc092
+/Users/adityadev/Desktop/sudoku-project/app/Main.hs:
+  hash: 0fb1fbc69252155dd45093c89f4c2a0d8703f635666f2d4713e8f3cd636589b8
+/Users/adityadev/Desktop/sudoku-project/package.yaml:
+  hash: 4254faf18936fd313bb3b53ab18324fd9d6606675f2e4c02b211929e0de5acd6
+/Users/adityadev/Desktop/sudoku-project/src/Board.hs:
+  hash: 4a5065ea4db237e99ad0924b47af3e9cd1f0ef7e676f8fa1e2c2ade55c084958
+/Users/adityadev/Desktop/sudoku-project/src/Difficulty.hs:
+  hash: 3e1b650fe0357d16cc24ba6d63ae78960646ee4f0fa01129758a0d235229aca9
+/Users/adityadev/Desktop/sudoku-project/src/Generator.hs:
+  hash: 8d0735dc699cf43631629e3f022cc5ba8bd6c3f7d307d62267b83a5b2b2c9f27
+/Users/adityadev/Desktop/sudoku-project/src/Scores.hs:
+  hash: 3acb25c6261e1579048b7049f5605c2bbfaf80c3d0e91d75ec5a118192be47dc
+/Users/adityadev/Desktop/sudoku-project/src/Solver.hs:
+  hash: b1a73561380bcaa53cd46d91d9bd39691606bf23ef9cf9336554503787fc92be
+/Users/adityadev/Desktop/sudoku-project/src/Utils.hs:
+  hash: dac2593eefce0c89244701e2573ed64fb43c8064332933bc05b1fc7742684606
+/Users/adityadev/Desktop/sudoku-project/sudoku-project.cabal:
+  hash: 39169b9c8f0fb63b5fc5f6e44a099bb3c2873fc947980ab81b09f0b7dfa110ad

@@ -1,0 +1,22 @@
+name: sudoku-project
+version: 0.1.0.0
+
+dependencies:
+  - base >= 4.7 && < 5
+  - random
+  - brick
+  - vty
+  - time
+  - containers
+
+executables:
+  sudoku-project:
+    main: Main.hs
+    source-dirs:
+      - app
+      - src
+    ghc-options:
+      - -Wall
+      - -threaded
+      - -rtsopts
+      - -with-rtsopts=-N
