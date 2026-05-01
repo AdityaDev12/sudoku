@@ -6,8 +6,11 @@ dependencies:
   - random
   - brick
   - vty
+  - vty-crossplatform
   - time
   - containers
+  - directory
+  - filepath
 
 executables:
   sudoku-project:

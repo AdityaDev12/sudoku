@@ -2,6 +2,7 @@ module Generator where
 
 import Board
 import Solver
+import Difficulty
 import System.Random (randomRIO)
 
 generateFullBoard :: IO Board
@@ -38,15 +39,25 @@ shuffle xs = do
   rest <- shuffle (a ++ bs)
   return (b : rest)
 
+-- Pick a random removal count within the difficulty's range,
+-- then attempt to remove that many cells while preserving uniqueness.
+generatePuzzle :: Difficulty -> IO (Board, Board)
+generatePuzzle diff = do
+  full      <- generateFullBoard
+  let (lo, hi) = cellsToRemove diff
+  target    <- randomRIO (lo, hi)
+  puzzle    <- removeCells target full
+  return (puzzle, full)
+
 removeCells :: Int -> Board -> IO Board
 removeCells 0 board = return board
 removeCells n board = do
   row <- randomRIO (0, 8)
   col <- randomRIO (0, 8)
   if board !! row !! col == 0
-    then removeCells n board
+    then removeCells n board          -- already empty, retry
     else do
       let newBoard = setValue board row col 0
       if hasUniqueSolution newBoard
         then removeCells (n - 1) newBoard
-        else removeCells n board
+        else removeCells n board      -- removal broke uniqueness, retry

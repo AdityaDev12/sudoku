@@ -26,7 +26,10 @@ executable sudoku-project
       base >=4.7 && <5
     , brick
     , containers
+    , directory
+    , filepath
     , random
     , time
     , vty
+    , vty-crossplatform
   default-language: Haskell2010

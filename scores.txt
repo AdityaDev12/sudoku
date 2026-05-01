@@ -1,0 +1,3 @@
+ScoreEntry {playerName = "Player", difficulty = "Easy", timeTaken = 127}
+ScoreEntry {playerName = "Player", difficulty = "Hard", timeTaken = 191}
+ScoreEntry {playerName = "Player", difficulty = "Medium", timeTaken = 0}
